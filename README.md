@@ -1,27 +1,16 @@
-# Catálogo de Constelações
+# React + Vite
 
-## Descrição
-Projeto desenvolvido para a disciplina de Experiência Criativa utilizando React no frontend, Node.js com Express no backend e MySQL como banco de dados. O sistema implementa um CRUD de constelações.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Aluno
-André Luis Scharaiber Alves
+Currently, two official plugins are available:
 
-## Funcionalidades
-- Listagem de constelações
-- Cadastro de constelações
-- Exclusão de constelações
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Tecnologias utilizadas
-- React
-- Node.js
-- Express
-- MySQL
-- Axios
+## React Compiler
 
-## Como executar o projeto
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### 
-cd backend ou frontend
-npm install
-node server.js ou npm run dev
-Node para o backend e npm para o front.
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
